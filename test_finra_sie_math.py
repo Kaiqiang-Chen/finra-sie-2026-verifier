@@ -131,8 +131,11 @@ class TestFinraSieMath(unittest.TestCase):
         self.assertEqual(r_2027["waiting_days"], 15)
         self.assertEqual(r_2027["earliest_retake_date"], "2027-02-03")
 
-        r_third = retake_waiting_period_days(datetime.date(2027, 2, 1), 3)
-        self.assertEqual(r_third["waiting_days"], 180)
+        r_third_legacy = retake_waiting_period_days(datetime.date(2026, 12, 15), 3)
+        self.assertEqual(r_third_legacy["waiting_days"], 180)
+
+        r_third_2027 = retake_waiting_period_days(datetime.date(2027, 2, 1), 3)
+        self.assertEqual(r_third_2027["waiting_days"], 60)
 
 
 if __name__ == "__main__":

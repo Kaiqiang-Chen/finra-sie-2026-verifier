@@ -11,7 +11,7 @@ Independent reference sheet compiled strictly from primary FINRA, SEC, MSRB, and
 | **Passing Score** | **70%** (scaled score) |
 | **Exam Fee** | **$100** (paid directly to FINRA via TESS / Prometric) |
 | **Score Validity** | **4 years** |
-| **Retake Waiting Period** | **30 days** after 1st/2nd fail through Jan 18, 2027; **15 days** effective **Jan 19, 2027** (FINRA Regulatory Notice 26-18); **180 days** after 3rd+ fail |
+| **Retake Waiting Period** | **30 days** (1st/2nd fail) / **180 days** (3rd+ fail) through Jan 18, 2027; **15 days** (1st/2nd) / **60 days** (3rd+) effective **Jan 19, 2027** (FINRA Regulatory Notice 26-18, Rule 1210.06) |
 
 ## 2. Official 4-Section Blueprint Weighting (75 Scored Questions)
 
@@ -34,7 +34,7 @@ Independent reference sheet compiled strictly from primary FINRA, SEC, MSRB, and
 3. **529 Education Savings Plan K–12 Annual Limit (Effective Jan 1, 2026)**
    - Annual qualified K–12 distribution limit increased from $10,000 to **$20,000** per beneficiary under federal legislation enacted in July 2025.
 4. **FINRA Regulatory Notice 26-18 (Retake Waiting Period)**
-   - Shortens the 1st and 2nd failed-attempt waiting period from **30 days to 15 days** effective **January 19, 2027** (3rd+ fail remains 180 days).
+   - Shortens failed-attempt waiting periods under FINRA Rule 1210.06 effective **January 19, 2027**: **30 → 15 days** after the 1st/2nd fail, and **180 → 60 days** after the 3rd+ fail.
 
 ## 4. Core Exam Formulas
 

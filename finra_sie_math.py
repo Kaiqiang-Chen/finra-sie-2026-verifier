@@ -11,7 +11,7 @@ Essentials (SIE) exam math and settlement calendar rules:
   - Mutual fund Public Offering Price (POP) & sales charge percentage
   - Convertible bond conversion ratio & stock parity; forward stock splits
   - Margin Reg T initial requirement (50% / $2,000 minimum) & 140% rehypothecation cap
-  - FINRA Regulatory Notice 26-18 retake waiting period schedule (30/30/180 vs. 15/15/180)
+  - FINRA Regulatory Notice 26-18 retake waiting period schedule (30/30/180 vs. 15/15/60)
 
 All formulas are independently implemented from primary SEC, FINRA, MSRB, and Federal Reserve
 specifications. Not affiliated with or endorsed by FINRA.
@@ -314,22 +314,27 @@ def margin_reg_t_initial(purchase_amount: float) -> dict[str, float]:
 
 def retake_waiting_period_days(failed_date: datetime.date, attempt_number: int) -> dict[str, object]:
     """
-    FINRA SIE retake waiting period schedule incorporating FINRA Regulatory Notice 26-18:
+    FINRA SIE retake waiting period schedule incorporating FINRA Regulatory Notice 26-18 (Rule 1210.06):
       - Through January 18, 2027: 30 days after 1st/2nd fail; 180 days after 3rd+ fail.
-      - Effective January 19, 2027: 15 days after 1st/2nd fail; 180 days after 3rd+ fail.
+      - Effective January 19, 2027: 15 days after 1st/2nd fail; 60 days after 3rd+ fail.
     """
     if attempt_number < 1:
         raise ValueError("attempt_number must be >= 1.")
     notice_26_18_effective = datetime.date(2027, 1, 19)
-    if attempt_number >= 3:
-        wait_days = 180
-        regime = "3rd+ failed attempt (180-day waiting period)"
-    elif failed_date >= notice_26_18_effective:
-        wait_days = 15
-        regime = "Effective Jan 19, 2027 (FINRA Regulatory Notice 26-18: 15-day waiting period)"
+    if failed_date >= notice_26_18_effective:
+        if attempt_number >= 3:
+            wait_days = 60
+            regime = "Effective Jan 19, 2027 (FINRA Regulatory Notice 26-18: 60-day waiting period after 3rd+ fail)"
+        else:
+            wait_days = 15
+            regime = "Effective Jan 19, 2027 (FINRA Regulatory Notice 26-18: 15-day waiting period)"
     else:
-        wait_days = 30
-        regime = "Through Jan 18, 2027 (30-day waiting period)"
+        if attempt_number >= 3:
+            wait_days = 180
+            regime = "Through Jan 18, 2027 (180-day waiting period after 3rd+ fail)"
+        else:
+            wait_days = 30
+            regime = "Through Jan 18, 2027 (30-day waiting period)"
     earliest_retake = failed_date + datetime.timedelta(days=wait_days)
     return {
         "failed_date": failed_date.isoformat(),

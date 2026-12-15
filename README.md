@@ -19,7 +19,7 @@ Many legacy SIE textbooks and flashcards still contain outdated T+2 settlement d
   - **Municipal Tax-Equivalent Yield (TEY)** and after-tax corporate yield comparisons
   - **Options T-Chart**: Breakeven, max gain, and max loss for Long/Short Calls & Puts
   - **Mutual Fund POP / Sales Charge %**, **Convertible Bond Parity**, **Forward Stock Splits**, and **Margin Reg T / 140% Rehypothecation**
-  - **FINRA Regulatory Notice 26-18** retake waiting period schedule (`30/30/180` through Jan 18, 2027 → `15/15/180` starting Jan 19, 2027)
+  - **FINRA Regulatory Notice 26-18** retake waiting period schedule (`30/30/180` through Jan 18, 2027 → `15/15/60` starting Jan 19, 2027)
 - [`test_finra_sie_math.py`](test_finra_sie_math.py) — Automated `unittest` suite covering holiday rollovers (Good Friday, Juneteenth), callable premium bonds, options, and margin edge cases.
 - [`FINRA-SIE-2026-CHEATSHEET.md`](FINRA-SIE-2026-CHEATSHEET.md) — Concise 2026–2027 exam spec sheet (80 items = 75 scored + 5 pretest, 105 min, 70% scaled pass) with primary FINRA/SEC links.
 
