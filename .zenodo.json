@@ -1,0 +1,33 @@
+{
+  "title": "FINRA SIE 2026-2027 Quantitative Formula & SEC Rule 15c6-1 T+1 Settlement Verification Library",
+  "description": "Zero-dependency MIT-licensed Python library, CLI, and unit test suite auditing FINRA Securities Industry Essentials (SIE) quantitative formulas (Bond Seesaw YTC/YTW, Options T-Chart payoffs, Municipal TEY, Margin Reg T/140% rehypothecation) and 2026-2027 NYSE holiday rollovers under SEC T+1 settlement. Paired with free no-login interactive browser calculators at https://seriesexam.com/tools.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chen, Kenneth",
+      "affiliation": "SeriesExam (Independent Financial Education Project)"
+    }
+  ],
+  "keywords": [
+    "FINRA SIE",
+    "T+1 Settlement",
+    "SEC Rule 15c6-1",
+    "Bond Yield to Call",
+    "Options Payoff",
+    "Financial Education",
+    "Open Educational Resource"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://seriesexam.com/tools",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://seriesexam.com/editorial-policy",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}
