@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "finra-sie-verifier"
+name = "seriesexam-sie-verifier"
 version = "0.1.0"
-description = "Zero-dependency Python library and CLI for verifying 2026-2027 FINRA SIE quantitative formulas and SEC Rule 15c6-1 T+1 NYSE settlement calendars."
+description = "Independent zero-dependency Python library and CLI by SeriesExam for verifying 2026-2027 FINRA SIE quantitative formulas and SEC Rule 15c6-1 T+1 NYSE settlement calendars (not affiliated with FINRA or NASAA)."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -39,7 +39,7 @@ Repository = "https://github.com/Kaiqiang-Chen/finra-sie-2026-verifier"
 Issues = "https://github.com/Kaiqiang-Chen/finra-sie-2026-verifier/issues"
 
 [project.scripts]
-finra-sie-verify = "finra_sie_math:_cli"
+seriesexam-sie-verify = "finra_sie_math:_cli"
 
 [tool.setuptools]
 py-modules = ["finra_sie_math"]

@@ -1,9 +1,9 @@
-# FINRA SIE 2026–2027 Math & Settlement Verifier
+# SeriesExam — Unofficial FINRA SIE 2026–2027 Math & Settlement Verifier
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-Zero-dependency Python library, CLI, and automated unit test suite for verifying **FINRA Securities Industry Essentials (SIE)** quantitative formulas and **2026–2027 NYSE T+1 settlement calendars**.
+Independent, zero-dependency Python library, CLI, and automated unit test suite by [SeriesExam](https://seriesexam.com/) for verifying **FINRA Securities Industry Essentials (SIE)** quantitative formulas and **2026–2027 NYSE T+1 settlement calendars**. *Not affiliated with, endorsed by, or sponsored by FINRA® or NASAA®. FINRA®, SIE®, and Securities Industry Essentials® are registered trademarks of FINRA.*
 
 ## Why This Repo Exists
 
@@ -56,5 +56,5 @@ Spotted an edge case in a settlement holiday, regulatory threshold, or bond conv
 |---|---|---|---|
 | **[FINRA Official SIE Practice Exam](https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam/practice-test)** | Free / No login | Official regulator baseline | Start here first for authentic exam phrasing (1 fixed 75-Q form) |
 | **[FINRA SIE Content Outline (Oct 2025 PDF)](https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf)** | Free / PDF | Official 80-item (75+5) blueprint | Verify exact section weights (16% / 44% / 31% / 9%) |
-| **[SeriesExam Interactive Calculators & 4×75-Q Mock Exams](https://seriesexam.com/tools)** *(Maintainer's project)* | Free core / No login | Yes — verified by this MIT repo | Drill 300 original questions + T+1 calendar, Bond Seesaw & Options T-Chart |
+| **[SeriesExam Calculators & 650-Q Free Exam Bank](https://seriesexam.com/tools)** *(Maintainer's project)* | Free core / No login | Yes — verified by this MIT repo | Drill 650 free original questions (6×75-Q SIE mocks + 4 SIE drills + Series 7/63/65/66 50-Q domain mocks; 1,100 total with optional $19 one-time Pass) + T+1 calendar, Bond Seesaw & Options T-Chart |
 | **[SeriesExam 1-Page 2026 Formula Dump Sheet](https://seriesexam.com/sie-dump-sheet)** *(Maintainer's project)* | Free / Printable | Yes (2026–2027 rules) | Rapid pre-exam formula and rule review |
